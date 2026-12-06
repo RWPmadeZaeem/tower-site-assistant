@@ -2,6 +2,11 @@
 
 A read-only LangChain + Gemini agent that answers field-engineer questions by combining **reference manuals**, **panel photos / diagrams** and **site & incident records**. JazzWorld AI Associate Program, Module 8, Session 3.
 
+**Live app:** https://tower-site-assistant-yuojq5jfqxlzvd9e8qekb3.streamlit.app  
+**Source:** https://github.com/RWPmadeZaeem/tower-site-assistant
+
+The deployed app replays the 14 evaluated runs and runs the read-only tools offline (no API key configured, so no Gemini usage). Live questions are enabled only when `GOOGLE_API_KEY` is set in the host's secrets (capped at 3 per session / 12 per day).
+
 > All equipment, codes, sites and incidents are fictional training data. This is a software exercise, not an operational guide.
 
 ![Architecture](architecture.svg)
