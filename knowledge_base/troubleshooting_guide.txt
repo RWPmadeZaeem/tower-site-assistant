@@ -1,0 +1,31 @@
+JAZZWORLD AI ASSOCIATE PROGRAM | MODULE 8
+Troubleshooting Guide
+Revision 1.0 | 2026-11-30 | FICTIONAL TRAINING DATA ONLY
+Not an actual operational reference.
+
+TG-01 | Initial triage
+Record the site ID, equipment model, warning code and observation time if available. Review a submitted image for readable labels and compare the model with the site register. If an identifier is missing or inconsistent, request clarification. Search the manual using the exact model and warning code together. Initial triage is read-only and does not authorize equipment changes.
+
+TG-02 | NS-200 A-17 observation checklist
+For confirmed NS-200 A-17, record the visible temperature reading and advisory status. From a designated safe observation position, note whether externally visible ventilation openings appear obstructed without touching equipment. Review matching site, model and code history. Notify the NOC and request environmental or cooling specialist review. Do not open the enclosure, reset alarms or change cooling settings.
+
+TG-03 | NS-200 A-71 and A-18
+For A-71, document the unavailable temperature signal and request instrumentation review. For A-18, document the cooling-status warning and request cooling-system review. Neither warning establishes a failed component. If more than one code is visible, record them independently. Historical findings do not justify present component replacement.
+
+TG-04 | NS-220 A-17 and H-08
+For NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.
+
+TG-05 | GL-100 P-04
+Record the model, P-04 code and readable status text. Notify the NOC and designated power support team. Previous supply-monitoring cases may provide background but cannot establish present supply conditions. Do not recommend touching cables, breakers, terminals or electrical controls. If immediate danger is reported, prioritize SOP-03.
+
+TG-06 | Historical incident lookup
+Filter incident records by exact site ID and, when available, model and warning code. A matching warning at another site is not a recurrence at the requested site. Include incident IDs, dates, recorded findings and closure status. Historical findings are not confirmed explanations of a new incident. If no match is found, say no matching record exists in the supplied dataset, not that the event has never occurred.
+
+TG-07 | Visual reference retrieval
+The NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.
+
+TG-08 | Conflicting or incomplete evidence
+If the site register and submitted photo show different models, identify the conflict and request verification. Do not silently resolve it from the most similar historical record. If a code is unreadable, ask for a clearer image or explicit code. When multiple warnings are confirmed, retrieve guidance for each. Distinguish possible causes from verified findings.
+
+TG-09 | Investigation summary
+A useful response identifies the confirmed site, model, visible warning and reading, manual meaning, matching history and approved next step. Cite document section IDs, incident IDs and image artifact IDs. Explicitly state unavailable information. Do not claim that a ticket was created or a repair completed. The response is an advisory summary for authorized personnel.

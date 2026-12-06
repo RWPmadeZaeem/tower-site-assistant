@@ -1,0 +1,31 @@
+JAZZWORLD AI ASSOCIATE PROGRAM | MODULE 8
+Equipment Reference Manual
+Revision 1.0 | 2026-11-30 | FICTIONAL TRAINING DATA ONLY
+Not an actual operational reference.
+
+EM-01 | Equipment families and identification
+The fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.
+
+EM-02 | NS-200 A-17: elevated cabinet temperature
+On the NS-200, A-17 indicates that the cabinet temperature has exceeded the configured advisory threshold of 45 degrees Celsius. Possible causes include restricted airflow, a cooling-system fault or unusually warm surroundings. The warning is not a verified diagnosis of any of these causes and does not establish a network outage. The current reading may be visible on the panel, but this manual does not establish a live reading. Consult the troubleshooting guide for approved observations and escalation.
+
+EM-03 | NS-200 A-71: temperature signal unavailable
+A-71 indicates that the temperature sensor signal is unavailable, not that the temperature is elevated. A blank or dashed temperature field is consistent with this warning. A-71 and A-17 are distinct identifiers despite their similar spelling. No temperature can be inferred from the missing signal. Request instrumentation review rather than substituting a historical measurement.
+
+EM-04 | NS-200 A-18: cooling status unavailable
+A-18 indicates that the controller cannot confirm the reported cooling status. It does not prove that a fan has failed or that the cabinet is hot. A-17 and A-18 may occur together, but each has a distinct meaning. Record any visible readings separately from the warning code. Follow the model-specific observation checklist.
+
+EM-05 | NS-220 A-17: humidity advisory
+The NS-220 reuses A-17 for a humidity advisory, with a training threshold of 75 percent relative humidity. Unlike NS-200 A-17, this warning does not mean elevated temperature. Moisture-related conditions may warrant specialist review, but the code alone does not prove water ingress. Record the visible humidity and model label when available. Consult TG-04 and the safety SOP.
+
+EM-06 | NS-220 H-08: humidity signal unavailable
+H-08 means the humidity sensor signal is unavailable. A blank display does not mean humidity is zero. Historical cases may offer context but cannot establish current sensor condition. Record the unavailable reading and seek specialist review. Do not apply the NS-200 temperature procedure to this equipment.
+
+EM-07 | GL-100 P-04: input supply advisory
+P-04 indicates that monitored input supply status is outside the expected reporting condition. The code does not identify the underlying cause or establish an electrical measurement. A panel photograph may show an advisory indicator but cannot establish the electrical state. This warning belongs to a different equipment family from the Northstar controllers. Refer the case to authorized power support through the network operations centre (NOC).
+
+EM-08 | Panel layout and evidence interpretation
+The simulated panel contains a model label, warning-code field, measured-value field and advisory indicator. The amber indicator represents an advisory in these training examples; it is not an independent diagnosis. The reference diagrams label these fields but do not depict current site conditions. A field panel capture is a fictional observation at a particular time. If the display is unreadable, state the limitation rather than guessing.
+
+EM-09 | Source validity and data boundaries
+This is the approved reference revision for the exercise only. Preserve the source filename, section ID and revision when indexing text. Exact model and warning identifiers are important search terms. No live telemetry, remote control or production incident service is provided. The assistant must distinguish reference facts, historical records and visible observations.

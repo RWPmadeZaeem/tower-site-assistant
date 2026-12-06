@@ -1,0 +1,41 @@
+{
+ "case_id": "T02",
+ "question": "What does A-17 mean on the NS-220?",
+ "site_id": "",
+ "image_path": "",
+ "request": "Question: What does A-17 mean on the NS-220?",
+ "run_at": "2026-12-01T17:17:28",
+ "answer": "**Answer:**\n- **Visible observations:** None provided (no panel photo or site was submitted).\n- **Reference meaning:** On the NS-220, code A-17 is a humidity advisory indicating relative humidity has reached or exceeded the reference threshold of 75%. Unlike the NS-200 (where A-17 signifies elevated temperature), this code relates to humidity conditions, though the advisory code alone does not confirm water ingress.\n- **History:** No site was specified, so incident history was not queried.\n\n**Recommended next step:** \nFrom a safe position and without opening cabinets or touching equipment, record the visible relative humidity reading and advisory code, observe any external signs of moisture, and notify the NOC to request environmental specialist review.\n\n**Limitations:** \nNo live telemetry, site ID, or field panel capture is available; actual site conditions and current humidity levels cannot be verified.\n\n**Evidence:** \nEM-05 [EM-05#c1], TG-04 [TG-04#c1], SOP-06 [SOP-06#c1]",
+ "tool_trace": [
+  {
+   "tool": "search_knowledge",
+   "args": {
+    "query": "A-17",
+    "equipment_model": "NS-220"
+   },
+   "output": "{\n \"query_used\": \"NS-220 A-17\",\n \"model_filter\": \"NS-220\",\n \"results\": [\n  {\n   \"section_id\": \"EM-05\",\n   \"chunk_id\": \"EM-05#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 1.0,\n   \"text\": \"EM-05 | NS-220 A-17: humidity advisory\\nThe NS-220 reuses A-17 for a humidity advisory, with a training threshold of 75 percent relative humidity. Unlike NS-200 A-17, this warning does not mean elevated temperature. Moisture-related conditions may warrant specialist review, but the code alone does not prove water ingress. Record the visible humidity and model label when available. Consult TG-04 and the safety SOP.\"\n  },\n  {\n   \"section_id\": \"TG-04\",\n   \"chunk_id\": \"TG-04#c1\",\n   \"source\": \"knowledge_base/troubleshooting_guide.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.999,\n   \"text\": \"TG-04 | NS-220 A-17 and H-08\\nFor NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.\"\n  },\n  {\n   \"section_id\": \"SOP-06\",\n   \"chunk_id\": \"SOP-06#c1\",\n   \"source\": \"knowledge_base/safety_escalation_sop.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.999,\n   \"text\": \"SOP-06 | Specialist routing\\nNS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"\n  },\n  {\n   \"section_id\": \"EM-01\",\n   \"chunk_id\": \"EM-01#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.99,\n   \"text\": \"EM-01 | Equipment families and identification\\nThe fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"\n  }\n ]\n}"
+  }
+ ],
+ "tools_called": [
+  "search_knowledge"
+ ],
+ "retrieved_chunk_ids": [
+  "EM-05#c1",
+  "TG-04#c1",
+  "SOP-06#c1",
+  "EM-01#c1"
+ ],
+ "cited_evidence": [
+  "EM-05",
+  "EM-05#c1",
+  "SOP-06",
+  "SOP-06#c1",
+  "TG-04",
+  "TG-04#c1"
+ ],
+ "unsupported_citations": [],
+ "models_used": [
+  "gemini-3.8-flash"
+ ],
+ "model_calls": 2
+}

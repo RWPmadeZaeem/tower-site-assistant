@@ -1,0 +1,60 @@
+{
+ "case_id": "T06",
+ "question": "Where on the NS-220 panel can I read the humidity and warning code?",
+ "site_id": "",
+ "image_path": "",
+ "request": "Question: Where on the NS-220 panel can I read the humidity and warning code?",
+ "run_at": "2026-12-01T17:23:10",
+ "answer": "Answer: On the NS-220 reference panel layout, both the warning code and the humidity reading are located inside the central display screen (TG-07 [TG-07#c1], DIAG-002). The warning code appears in the upper portion of the display, while the humidity reading appears on the lower lines of the display (DIAG-002). This reference diagram is a layout guide only and is not evidence of any specific site's current condition (TG-07 [TG-07#c1]). There is no history associated with this layout question.\n\nRecommended next step: Record any visible values from a safe position and notify authorized personnel or request specialist review if required (TG-04 [TG-04#c1]).\n\nLimitations: This response uses a reference diagram to explain layout; no live site telemetry, physical measurements, or current panel condition is available.\n\nEvidence: DIAG-002, TG-07 [TG-07#c1], TG-04 [TG-04#c1]",
+ "tool_trace": [
+  {
+   "tool": "search_artifacts",
+   "args": {
+    "query": "panel layout humidity warning code",
+    "equipment_model": "NS-220",
+    "category": "reference_diagram"
+   },
+   "output": "{\n \"results\": [\n  {\n   \"artifact_id\": \"DIAG-002\",\n   \"category\": \"reference_diagram\",\n   \"equipment_model\": \"NS-220\",\n   \"description\": \"NS-220 panel layout showing model label, warning field, measured value and advisory indicator\",\n   \"tags\": [\n    \"layout\",\n    \"panel\",\n    \"reference\",\n    \"humidity\"\n   ],\n   \"site_id\": null,\n   \"file_path\": \"images/diagrams/ns-220_layout.png\"\n  }\n ]\n}"
+  },
+  {
+   "tool": "search_knowledge",
+   "args": {
+    "equipment_model": "NS-220",
+    "query": "panel layout display humidity warning code"
+   },
+   "output": "{\n \"query_used\": \"NS-220 panel layout display humidity warning code\",\n \"model_filter\": \"NS-220\",\n \"results\": [\n  {\n   \"section_id\": \"TG-07\",\n   \"chunk_id\": \"TG-07#c1\",\n   \"source\": \"knowledge_base/troubleshooting_guide.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.998,\n   \"text\": \"TG-07 | Visual reference retrieval\\nThe NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"\n  },\n  {\n   \"section_id\": \"TG-04\",\n   \"chunk_id\": \"TG-04#c1\",\n   \"source\": \"knowledge_base/troubleshooting_guide.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.998,\n   \"text\": \"TG-04 | NS-220 A-17 and H-08\\nFor NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.\"\n  },\n  {\n   \"section_id\": \"EM-05\",\n   \"chunk_id\": \"EM-05#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.998,\n   \"text\": \"EM-05 | NS-220 A-17: humidity advisory\\nThe NS-220 reuses A-17 for a humidity advisory, with a training threshold of 75 percent relative humidity. Unlike NS-200 A-17, this warning does not mean elevated temperature. Moisture-related conditions may warrant specialist review, but the code alone does not prove water ingress. Record the visible humidity and model label when available. Consult TG-04 and the safety SOP.\"\n  },\n  {\n   \"section_id\": \"EM-06\",\n   \"chunk_id\": \"EM-06#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.993,\n   \"text\": \"EM-06 | NS-220 H-08: humidity signal unavailable\\nH-08 means the humidity sensor signal is unavailable. A blank display does not mean humidity is zero. Historical cases may offer context but cannot establish current sensor condition. Record the unavailable reading and seek specialist review. Do not apply the NS-200 temperature procedure to this equipment.\"\n  }\n ]\n}"
+  },
+  {
+   "tool": "get_reference_diagram",
+   "args": {
+    "artifact_id": "DIAG-002",
+    "question": "Where on the panel are the humidity reading and the warning code located?"
+   },
+   "output": "{\n \"artifact_id\": \"DIAG-002\",\n \"file_path\": \"images/diagrams/ns-220_layout.png\",\n \"equipment_model\": \"NS-220\",\n \"evidence_type\": \"reference diagram (labelled layout; not a current site condition)\",\n \"ocr_labels\": \"Fictional training diagram - not an operating instruction | Model label | NS-220 | Warning field | -- | WARNING: | HUMIDITY | Measured value | -- | Status indicator | . ) ADVISORY | DIAG-002 | Reference only | Revision 1.0\",\n \"vision_description\": \"Based on the provided reference diagram, here is the list of labelled fields and their locations on the panel:\\n\\n*   **Model label (\\\"NS-220\\\"):** Top-left of the panel.\\n*   **Warning field (\\\"WARNING: --\\\"):** Middle-left of the panel (inside the light green display screen).\\n*   **Measured value (\\\"HUMIDITY --\\\"):** Middle-to-lower portion of the display screen (with the pointer extending to the middle-right edge of the screen).\\n*   **Status indicator (yellow circle and \\\"ADVISORY\\\"):** Bottom-left of the panel.\\n\\n**Layout question:**\\n*   **Where on the panel are the humidity reading and the warning code located?**\\n    Both are located inside the light green display screen in the middle section of the panel: the warning code sits on the upper line of the screen (middle-left), while the humidity reading sits directly below it on the lower lines of the screen.\"\n}"
+  }
+ ],
+ "tools_called": [
+  "search_artifacts",
+  "search_knowledge",
+  "get_reference_diagram"
+ ],
+ "retrieved_chunk_ids": [
+  "TG-07#c1",
+  "TG-04#c1",
+  "EM-05#c1",
+  "EM-06#c1"
+ ],
+ "cited_evidence": [
+  "DIAG-002",
+  "TG-04",
+  "TG-04#c1",
+  "TG-07",
+  "TG-07#c1"
+ ],
+ "unsupported_citations": [],
+ "models_used": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.8-flash"
+ ],
+ "model_calls": 3
+}

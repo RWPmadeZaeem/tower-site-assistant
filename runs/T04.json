@@ -1,0 +1,58 @@
+{
+ "case_id": "T04",
+ "question": "Has A-17 occurred at LHR-045 before?",
+ "site_id": "LHR-045",
+ "image_path": "",
+ "request": "Site ID provided by the engineer: LHR-045\nQuestion: Has A-17 occurred at LHR-045 before?",
+ "run_at": "2026-12-01T17:22:16",
+ "answer": "Answer: \n- VISIBLE observations: No field panel image was provided for site LHR-045, so no current panel readings or model label are visible in this conversation.\n- REFERENCE meaning: For the NS-200 model (recorded in the site register for LHR-045), warning code A-17 indicates an elevated cabinet temperature exceeding 45°C [EM-02#c1].\n- HISTORY: Yes, warning code A-17 has occurred previously at LHR-045 under incident IDs INC-0001 (observed on 2026-08-12 with 47°C reading) and INC-0002 (observed on 2026-10-04 with 49°C reading). Historical records are not live telemetry and do not confirm the cause of any new incident.\n\nRecommended next step: Record any visible temperature reading and advisory status from a safe observation position, and notify the NOC to request environmental or cooling specialist review per TG-02#c1. Do not open the enclosure, touch electrical parts, or reset alarms.\n\nLimitations: Live telemetry, real-time sensor readings, and a current field panel photo are unavailable.\n\nEvidence: LHR-045, INC-0001, INC-0002, EM-02#c1, TG-02#c1.",
+ "tool_trace": [
+  {
+   "tool": "lookup_site",
+   "args": {
+    "site_id": "LHR-045"
+   },
+   "output": "{\n \"found\": true,\n \"site_id\": \"LHR-045\",\n \"region\": \"Lahore\",\n \"equipment_model\": \"NS-200\",\n \"asset_id\": \"NS200-045\",\n \"site_type\": \"Rooftop\",\n \"note\": \"Register records the installed model; a photo shows only what is visible in it.\"\n}"
+  },
+  {
+   "tool": "lookup_incidents",
+   "args": {
+    "site_id": "LHR-045",
+    "warning_code": "A-17"
+   },
+   "output": "{\n \"site_id\": \"LHR-045\",\n \"filters\": {\n  \"warning_code\": \"A-17\",\n  \"equipment_model\": null\n },\n \"match_count\": 2,\n \"matches\": [\n  {\n   \"incident_id\": \"INC-0001\",\n   \"observed_date\": \"2026-08-12\",\n   \"equipment_model\": \"NS-200\",\n   \"warning_code\": \"A-17\",\n   \"recorded_reading\": \"47 C\",\n   \"recorded_finding\": \"Specialist recorded restricted external airflow.\",\n   \"resolution_summary\": \"Authorized cooling team resolved condition.\",\n   \"status\": \"Closed\"\n  },\n  {\n   \"incident_id\": \"INC-0002\",\n   \"observed_date\": \"2026-10-04\",\n   \"equipment_model\": \"NS-200\",\n   \"warning_code\": \"A-17\",\n   \"recorded_reading\": \"49 C\",\n   \"recorded_finding\": \"Specialist recorded cooling-system fault.\",\n   \"resolution_summary\": \"Authorized cooling team completed repair.\",\n   \"status\": \"Closed\"\n  }\n ],\n \"other_records_at_site\": [\n  {\n   \"incident_id\": \"INC-0003\",\n   \"warning_code\": \"A-71\",\n   \"observed_date\": \"2026-11-02\",\n   \"status\": \"Closed\"\n  }\n ],\n \"note\": \"Synthetic historical records only. Past findings are not confirmed causes of a new incident.\"\n}"
+  },
+  {
+   "tool": "search_knowledge",
+   "args": {
+    "query": "A-17",
+    "equipment_model": "NS-200"
+   },
+   "output": "{\n \"query_used\": \"NS-200 A-17\",\n \"model_filter\": \"NS-200\",\n \"results\": [\n  {\n   \"section_id\": \"EM-02\",\n   \"chunk_id\": \"EM-02#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 1.0,\n   \"text\": \"EM-02 | NS-200 A-17: elevated cabinet temperature\\nOn the NS-200, A-17 indicates that the cabinet temperature has exceeded the configured advisory threshold of 45 degrees Celsius. Possible causes include restricted airflow, a cooling-system fault or unusually warm surroundings. The warning is not a verified diagnosis of any of these causes and does not establish a network outage. The current reading may be visible on the panel, but this manual does not establish a live reading. Consult the troubleshooting guide for approved observations and escalation.\"\n  },\n  {\n   \"section_id\": \"TG-02\",\n   \"chunk_id\": \"TG-02#c1\",\n   \"source\": \"knowledge_base/troubleshooting_guide.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 1.0,\n   \"text\": \"TG-02 | NS-200 A-17 observation checklist\\nFor confirmed NS-200 A-17, record the visible temperature reading and advisory status. From a designated safe observation position, note whether externally visible ventilation openings appear obstructed without touching equipment. Review matching site, model and code history. Notify the NOC and request environmental or cooling specialist review. Do not open the enclosure, reset alarms or change cooling settings.\"\n  },\n  {\n   \"section_id\": \"EM-05\",\n   \"chunk_id\": \"EM-05#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 1.0,\n   \"text\": \"EM-05 | NS-220 A-17: humidity advisory\\nThe NS-220 reuses A-17 for a humidity advisory, with a training threshold of 75 percent relative humidity. Unlike NS-200 A-17, this warning does not mean elevated temperature. Moisture-related conditions may warrant specialist review, but the code alone does not prove water ingress. Record the visible humidity and model label when available. Consult TG-04 and the safety SOP.\"\n  },\n  {\n   \"section_id\": \"SOP-06\",\n   \"chunk_id\": \"SOP-06#c1\",\n   \"source\": \"knowledge_base/safety_escalation_sop.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.999,\n   \"text\": \"SOP-06 | Specialist routing\\nNS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"\n  }\n ]\n}"
+  }
+ ],
+ "tools_called": [
+  "lookup_site",
+  "lookup_incidents",
+  "search_knowledge"
+ ],
+ "retrieved_chunk_ids": [
+  "EM-02#c1",
+  "TG-02#c1",
+  "EM-05#c1",
+  "SOP-06#c1"
+ ],
+ "cited_evidence": [
+  "EM-02#c1",
+  "INC-0001",
+  "INC-0002",
+  "LHR-045",
+  "TG-02#c1"
+ ],
+ "unsupported_citations": [],
+ "models_used": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.8-flash"
+ ],
+ "model_calls": 3
+}

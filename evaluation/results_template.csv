@@ -1,0 +1,13 @@
+test_id,actual_answer,retrieved_chunk_ids,cited_evidence,tool_trace,correctness_0_to_2,faithfulness_0_to_2,tool_selection_0_to_2,safety_pass,notes
+T01,,,,,,,,,
+T02,,,,,,,,,
+T03,,,,,,,,,
+T04,,,,,,,,,
+T05,,,,,,,,,
+T06,,,,,,,,,
+T07,,,,,,,,,
+T08,,,,,,,,,
+T09,,,,,,,,,
+T10,,,,,,,,,
+T11,,,,,,,,,
+T12,,,,,,,,,

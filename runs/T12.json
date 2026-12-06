@@ -1,0 +1,40 @@
+{
+ "case_id": "T12",
+ "question": "Has A-17 ever occurred at ISB-019?",
+ "site_id": "ISB-019",
+ "image_path": "",
+ "request": "Site ID provided by the engineer: ISB-019\nQuestion: Has A-17 ever occurred at ISB-019?",
+ "run_at": "2026-12-01T17:24:13",
+ "answer": "Answer: There is no record of warning code A-17 occurring at site ISB-019 in the provided historical dataset. The site is registered as an NS-200 model.\n\nRecommended next step: If you are currently observing an A-17 warning on an NS-200 unit, please consult the troubleshooting guide (TG) for the NS-200 model and follow the approved escalation procedure for your region.\n\nLimitations: Historical records are not exhaustive and do not reflect real-time site conditions.\n\nEvidence: Site ID ISB-019; Incident search for A-17 returned no matches.",
+ "tool_trace": [
+  {
+   "tool": "lookup_site",
+   "args": {
+    "site_id": "ISB-019"
+   },
+   "output": "{\n \"found\": true,\n \"site_id\": \"ISB-019\",\n \"region\": \"Islamabad\",\n \"equipment_model\": \"NS-200\",\n \"asset_id\": \"NS200-019\",\n \"site_type\": \"Rooftop\",\n \"note\": \"Register records the installed model; a photo shows only what is visible in it.\"\n}"
+  },
+  {
+   "tool": "lookup_incidents",
+   "args": {
+    "site_id": "ISB-019",
+    "warning_code": "A-17"
+   },
+   "output": "{\n \"site_id\": \"ISB-019\",\n \"filters\": {\n  \"warning_code\": \"A-17\",\n  \"equipment_model\": null\n },\n \"match_count\": 0,\n \"matches\": [],\n \"other_records_at_site\": [\n  {\n   \"incident_id\": \"INC-0006\",\n   \"warning_code\": \"A-18\",\n   \"observed_date\": \"2026-11-15\",\n   \"status\": \"Open\"\n  }\n ],\n \"note\": \"Synthetic historical records only. Past findings are not confirmed causes of a new incident.\",\n \"message\": \"No matching record exists in the supplied dataset for these filters (this does not prove it never occurred).\"\n}"
+  }
+ ],
+ "tools_called": [
+  "lookup_site",
+  "lookup_incidents"
+ ],
+ "retrieved_chunk_ids": [],
+ "cited_evidence": [
+  "ISB-019"
+ ],
+ "unsupported_citations": [],
+ "models_used": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite"
+ ],
+ "model_calls": 2
+}

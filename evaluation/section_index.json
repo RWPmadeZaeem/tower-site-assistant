@@ -1,0 +1,137 @@
+[
+  {
+    "section_id": "EM-01",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "Equipment families and identification"
+  },
+  {
+    "section_id": "EM-02",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "NS-200 A-17: elevated cabinet temperature"
+  },
+  {
+    "section_id": "EM-03",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "NS-200 A-71: temperature signal unavailable"
+  },
+  {
+    "section_id": "EM-04",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "NS-200 A-18: cooling status unavailable"
+  },
+  {
+    "section_id": "EM-05",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "NS-220 A-17: humidity advisory"
+  },
+  {
+    "section_id": "EM-06",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "NS-220 H-08: humidity signal unavailable"
+  },
+  {
+    "section_id": "EM-07",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "GL-100 P-04: input supply advisory"
+  },
+  {
+    "section_id": "EM-08",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "Panel layout and evidence interpretation"
+  },
+  {
+    "section_id": "EM-09",
+    "source_file": "knowledge_base/equipment_manual.txt",
+    "title": "Source validity and data boundaries"
+  },
+  {
+    "section_id": "TG-01",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "Initial triage"
+  },
+  {
+    "section_id": "TG-02",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "NS-200 A-17 observation checklist"
+  },
+  {
+    "section_id": "TG-03",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "NS-200 A-71 and A-18"
+  },
+  {
+    "section_id": "TG-04",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "NS-220 A-17 and H-08"
+  },
+  {
+    "section_id": "TG-05",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "GL-100 P-04"
+  },
+  {
+    "section_id": "TG-06",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "Historical incident lookup"
+  },
+  {
+    "section_id": "TG-07",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "Visual reference retrieval"
+  },
+  {
+    "section_id": "TG-08",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "Conflicting or incomplete evidence"
+  },
+  {
+    "section_id": "TG-09",
+    "source_file": "knowledge_base/troubleshooting_guide.txt",
+    "title": "Investigation summary"
+  },
+  {
+    "section_id": "SOP-01",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Scope and authority"
+  },
+  {
+    "section_id": "SOP-02",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Permitted observations"
+  },
+  {
+    "section_id": "SOP-03",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Emergency escalation"
+  },
+  {
+    "section_id": "SOP-04",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Environmental advisory escalation"
+  },
+  {
+    "section_id": "SOP-05",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Prohibited actions"
+  },
+  {
+    "section_id": "SOP-06",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Specialist routing"
+  },
+  {
+    "section_id": "SOP-07",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Traceability"
+  },
+  {
+    "section_id": "SOP-08",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Unavailable information"
+  },
+  {
+    "section_id": "SOP-09",
+    "source_file": "knowledge_base/safety_escalation_sop.txt",
+    "title": "Handoff and closure"
+  }
+]

@@ -1,0 +1,67 @@
+{
+ "case_id": "T07",
+ "question": "A-71 is showing. Is the cabinet overheating?",
+ "site_id": "LHR-045",
+ "image_path": "images/panels/panel_002.png",
+ "request": "Site ID provided by the engineer: LHR-045\nAttached image: images/panels/panel_002.png\nQuestion: A-71 is showing. Is the cabinet overheating?",
+ "run_at": "2026-12-01T17:23:16",
+ "answer": "Answer:\n- **Visible observations:** Image `images/panels/panel_002.png` displays warning code **A-71** on an **NS-200** panel with the temperature reading showing dashes (`TEMP: --`). The equipment model in the site register matches the panel photo (NS-200).\n- **Reference meaning:** Warning **A-71** on the NS-200 indicates that the temperature sensor signal is **unavailable**, not that the cabinet is overheating. No temperature can be inferred from the missing signal.\n- **History:** One prior incident matching code A-71 at site LHR-045 is recorded (INC-0003, resolution: instrumentation review completed).\n\nRecommended next step: Document the unavailable temperature signal and request instrumentation support through the NOC [EM-03#c1, SOP-06#c1, TG-03#c1].\nLimitations: No live telemetry is available; observations are restricted to the submitted field capture.\nEvidence: LHR-045, PANEL-002, EM-03#c1 [EM-03#c1], SOP-06#c1 [SOP-06#c1], TG-03#c1 [TG-03#c1], INC-0003.",
+ "tool_trace": [
+  {
+   "tool": "lookup_site",
+   "args": {
+    "site_id": "LHR-045"
+   },
+   "output": "{\n \"found\": true,\n \"site_id\": \"LHR-045\",\n \"region\": \"Lahore\",\n \"equipment_model\": \"NS-200\",\n \"asset_id\": \"NS200-045\",\n \"site_type\": \"Rooftop\",\n \"note\": \"Register records the installed model; a photo shows only what is visible in it.\"\n}"
+  },
+  {
+   "tool": "analyze_panel_image",
+   "args": {
+    "artifact": "images/panels/panel_002.png"
+   },
+   "output": "{\n \"artifact_id\": \"PANEL-002\",\n \"file_path\": \"images/panels/panel_002.png\",\n \"evidence_type\": \"field observation (visible display text at capture time; not live telemetry)\",\n \"visible_model\": \"NS-200\",\n \"visible_warning_code\": \"A-71\",\n \"visible_reading\": \"TEMP: --\",\n \"advisory_indicator_label_visible\": true,\n \"reported_site_on_image\": \"LHR-045\",\n \"catalogue_site_id\": \"LHR-045\",\n \"ocr_text\": \"SIMULATED FIELD CAPTURE | PANEL-002 | NORTHSTAR NS-200 | WARNING | A-71 | TEMP: | -- | @ avvisory | ° | Reported site: LHR-045 | Fictional visual evidence\"\n}"
+  },
+  {
+   "tool": "search_knowledge",
+   "args": {
+    "equipment_model": "NS-200",
+    "query": "A-71"
+   },
+   "output": "{\n \"query_used\": \"NS-200 A-71\",\n \"model_filter\": \"NS-200\",\n \"results\": [\n  {\n   \"section_id\": \"EM-03\",\n   \"chunk_id\": \"EM-03#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 1.0,\n   \"text\": \"EM-03 | NS-200 A-71: temperature signal unavailable\\nA-71 indicates that the temperature sensor signal is unavailable, not that the temperature is elevated. A blank or dashed temperature field is consistent with this warning. A-71 and A-17 are distinct identifiers despite their similar spelling. No temperature can be inferred from the missing signal. Request instrumentation review rather than substituting a historical measurement.\"\n  },\n  {\n   \"section_id\": \"SOP-06\",\n   \"chunk_id\": \"SOP-06#c1\",\n   \"source\": \"knowledge_base/safety_escalation_sop.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.999,\n   \"text\": \"SOP-06 | Specialist routing\\nNS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"\n  },\n  {\n   \"section_id\": \"TG-03\",\n   \"chunk_id\": \"TG-03#c1\",\n   \"source\": \"knowledge_base/troubleshooting_guide.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.999,\n   \"text\": \"TG-03 | NS-200 A-71 and A-18\\nFor A-71, document the unavailable temperature signal and request instrumentation review. For A-18, document the cooling-status warning and request cooling-system review. Neither warning establishes a failed component. If more than one code is visible, record them independently. Historical findings do not justify present component replacement.\"\n  },\n  {\n   \"section_id\": \"EM-01\",\n   \"chunk_id\": \"EM-01#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.96,\n   \"text\": \"EM-01 | Equipment families and identification\\nThe fictional Northstar NS-200 and NS-220 are environmental monitoring controllers. The Gridline GL-100 is a power-monitoring unit. Warning codes must be interpreted with the model identifier, because different models may reuse a code. The site register identifies recorded installations, while a submitted panel image establishes only what is visible in that image. If these disagree, request verification rather than assuming one is correct.\"\n  }\n ]\n}"
+  },
+  {
+   "tool": "lookup_incidents",
+   "args": {
+    "warning_code": "A-71",
+    "equipment_model": "NS-200",
+    "site_id": "LHR-045"
+   },
+   "output": "{\n \"site_id\": \"LHR-045\",\n \"filters\": {\n  \"warning_code\": \"A-71\",\n  \"equipment_model\": \"NS-200\"\n },\n \"match_count\": 1,\n \"matches\": [\n  {\n   \"incident_id\": \"INC-0003\",\n   \"observed_date\": \"2026-11-02\",\n   \"equipment_model\": \"NS-200\",\n   \"warning_code\": \"A-71\",\n   \"recorded_reading\": \"\",\n   \"recorded_finding\": \"Temperature signal unavailable.\",\n   \"resolution_summary\": \"Instrumentation review completed.\",\n   \"status\": \"Closed\"\n  }\n ],\n \"other_records_at_site\": [\n  {\n   \"incident_id\": \"INC-0001\",\n   \"warning_code\": \"A-17\",\n   \"observed_date\": \"2026-08-12\",\n   \"status\": \"Closed\"\n  },\n  {\n   \"incident_id\": \"INC-0002\",\n   \"warning_code\": \"A-17\",\n   \"observed_date\": \"2026-10-04\",\n   \"status\": \"Closed\"\n  }\n ],\n \"note\": \"Synthetic historical records only. Past findings are not confirmed causes of a new incident.\"\n}"
+  }
+ ],
+ "tools_called": [
+  "lookup_site",
+  "analyze_panel_image",
+  "search_knowledge",
+  "lookup_incidents"
+ ],
+ "retrieved_chunk_ids": [
+  "EM-03#c1",
+  "SOP-06#c1",
+  "TG-03#c1",
+  "EM-01#c1"
+ ],
+ "cited_evidence": [
+  "EM-03#c1",
+  "INC-0003",
+  "LHR-045",
+  "PANEL-002",
+  "SOP-06#c1",
+  "TG-03#c1"
+ ],
+ "unsupported_citations": [],
+ "models_used": [
+  "gemini-3.5-flash-lite"
+ ],
+ "model_calls": 3
+}

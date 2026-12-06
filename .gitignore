@@ -1,0 +1,9 @@
+# secrets — never commit or zip
+.env
+.streamlit/secrets.toml
+# local / generated
+.venv/
+__pycache__/
+.flashrank_cache/
+runs/live-*.json
+.DS_Store

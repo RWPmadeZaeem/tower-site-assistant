@@ -1,0 +1,16 @@
+# Tower Site Assistant — Python 3.11 (versions tested locally)
+streamlit==1.68.0
+langchain==1.5.2
+langchain-core==1.8.5
+langgraph==1.2.24
+langchain-community==0.4.2
+langchain-google-genai==4.5.3
+langchain-text-splitters==1.2.0
+faiss-cpu==1.16.0
+rank-bm25==0.2.2
+flashrank==0.2.10
+pytesseract==0.3.13
+pillow==12.3.0
+pandas==3.1.2
+pydantic==2.14.4
+python-dotenv==1.2.4

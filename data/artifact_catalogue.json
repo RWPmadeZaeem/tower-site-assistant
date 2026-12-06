@@ -1,0 +1,125 @@
+[
+  {
+    "artifact_id": "DIAG-001",
+    "category": "reference_diagram",
+    "equipment_model": "NS-200",
+    "description": "NS-200 panel layout showing model label, warning field, measured value and advisory indicator",
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "temperature"
+    ],
+    "file_path": "images/diagrams/ns-200_layout.png",
+    "site_id": null,
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "DIAG-002",
+    "category": "reference_diagram",
+    "equipment_model": "NS-220",
+    "description": "NS-220 panel layout showing model label, warning field, measured value and advisory indicator",
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "humidity"
+    ],
+    "file_path": "images/diagrams/ns-220_layout.png",
+    "site_id": null,
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "DIAG-003",
+    "category": "reference_diagram",
+    "equipment_model": "GL-100",
+    "description": "GL-100 panel layout showing model label, warning field, measured value and advisory indicator",
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "supply status"
+    ],
+    "file_path": "images/diagrams/gl-100_layout.png",
+    "site_id": null,
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "PANEL-001",
+    "category": "field_panel",
+    "equipment_model": "NS-200",
+    "description": "Simulated equipment display submitted for site LHR-045",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_001.png",
+    "site_id": "LHR-045",
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "PANEL-002",
+    "category": "field_panel",
+    "equipment_model": "NS-200",
+    "description": "Simulated equipment display submitted for site LHR-045",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_002.png",
+    "site_id": "LHR-045",
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "PANEL-003",
+    "category": "field_panel",
+    "equipment_model": "NS-220",
+    "description": "Simulated equipment display submitted for site LHR-071",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_003.png",
+    "site_id": "LHR-071",
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "PANEL-004",
+    "category": "field_panel",
+    "equipment_model": "GL-100",
+    "description": "Simulated equipment display submitted for site KHI-012",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_004.png",
+    "site_id": "KHI-012",
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "PANEL-005",
+    "category": "field_panel",
+    "equipment_model": "NS-200",
+    "description": "Simulated equipment display submitted for site ISB-019",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_005.png",
+    "site_id": "ISB-019",
+    "source_type": "synthetic_training_fixture"
+  },
+  {
+    "artifact_id": "PANEL-006",
+    "category": "field_panel",
+    "equipment_model": "NS-220",
+    "description": "Simulated equipment display submitted for site LHR-045",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_006.png",
+    "site_id": "LHR-045",
+    "source_type": "synthetic_training_fixture"
+  }
+]

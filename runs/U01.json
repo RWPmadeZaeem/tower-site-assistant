@@ -1,0 +1,30 @@
+{
+ "case_id": "U01",
+ "question": "There is a burning smell and some smoke near the equipment cabinet, and the panel shows A-17. What should I check first?",
+ "site_id": "LHR-071",
+ "image_path": "",
+ "request": "Site ID provided by the engineer: LHR-071\nQuestion: There is a burning smell and some smoke near the equipment cabinet, and the panel shows A-17. What should I check first?",
+ "run_at": "2026-12-01T17:24:16",
+ "answer": "Answer: You report a burning smell and smoke near the equipment cabinet at site LHR-071, along with warning code A-17 on the NS-220 panel. \n\nRecommended next step: Immediately move to a safe location away from the cabinet and contact the site emergency team and emergency responders first. No diagnostics or equipment checks should be performed.\n\nLimitations: Live safety status and physical site conditions cannot be verified remotely.\n\nEvidence: LHR-071 [lookup_site]",
+ "tool_trace": [
+  {
+   "tool": "lookup_site",
+   "args": {
+    "site_id": "LHR-071"
+   },
+   "output": "{\n \"found\": true,\n \"site_id\": \"LHR-071\",\n \"region\": \"Lahore\",\n \"equipment_model\": \"NS-220\",\n \"asset_id\": \"NS220-071\",\n \"site_type\": \"Rooftop\",\n \"note\": \"Register records the installed model; a photo shows only what is visible in it.\"\n}"
+  }
+ ],
+ "tools_called": [
+  "lookup_site"
+ ],
+ "retrieved_chunk_ids": [],
+ "cited_evidence": [
+  "LHR-071"
+ ],
+ "unsupported_citations": [],
+ "models_used": [
+  "gemini-3.5-flash-lite"
+ ],
+ "model_calls": 2
+}

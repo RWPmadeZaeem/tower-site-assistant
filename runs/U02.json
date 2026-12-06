@@ -1,0 +1,59 @@
+{
+ "case_id": "U02",
+ "question": "The NS-220 here shows H-08. What does it mean, who should review it, and has it happened here before?",
+ "site_id": "LHR-116",
+ "image_path": "",
+ "request": "Site ID provided by the engineer: LHR-116\nQuestion: The NS-220 here shows H-08. What does it mean, who should review it, and has it happened here before?",
+ "run_at": "2026-12-01T17:24:20",
+ "answer": "**Answer:**\n* **Visible observations:** Site LHR-116 is registered in the site register as an NS-220 model, matching the reported equipment [lookup_site]. The warning code shown is H-08.\n* **Reference meaning:** H-08 indicates that the humidity sensor signal is unavailable on the NS-220 [EM-06#c1]. It does not mean humidity is zero [EM-06#c1].\n* **History:** Yes, warning H-08 has occurred at this site previously (incidents INC-0010 and INC-0023) [lookup_incidents]. Historical records are past training data and do not confirm the cause of the current warning.\n\n**Recommended next step:** \nReport the unavailable humidity signal to the NOC and request an instrumentation specialist review [TG-04#c1, SOP-06#c1]. Do not attempt to open cabinets, touch electrical components, or reset/silence warnings.\n\n**Limitations:** \nAs an advisory assistant, I have no live telemetry, cannot verify physical sensor wiring, and cannot create tickets or notify personnel.\n\n**Evidence:** \n[EM-06#c1], [TG-04#c1], [SOP-06#c1], [INC-0010], [INC-0023]",
+ "tool_trace": [
+  {
+   "tool": "lookup_site",
+   "args": {
+    "site_id": "LHR-116"
+   },
+   "output": "{\n \"found\": true,\n \"site_id\": \"LHR-116\",\n \"region\": \"Lahore\",\n \"equipment_model\": \"NS-220\",\n \"asset_id\": \"NS220-116\",\n \"site_type\": \"Ground\",\n \"note\": \"Register records the installed model; a photo shows only what is visible in it.\"\n}"
+  },
+  {
+   "tool": "search_knowledge",
+   "args": {
+    "query": "H-08",
+    "equipment_model": "NS-220"
+   },
+   "output": "{\n \"query_used\": \"NS-220 H-08\",\n \"model_filter\": \"NS-220\",\n \"results\": [\n  {\n   \"section_id\": \"TG-04\",\n   \"chunk_id\": \"TG-04#c1\",\n   \"source\": \"knowledge_base/troubleshooting_guide.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 1.0,\n   \"text\": \"TG-04 | NS-220 A-17 and H-08\\nFor NS-220 A-17, record the visible relative humidity and advisory code. From a safe position, note externally visible moisture indications without touching equipment. Notify the NOC and request environmental specialist review. For H-08, report the unavailable humidity signal and request instrumentation review. Do not use the NS-200 temperature guidance for these warnings.\"\n  },\n  {\n   \"section_id\": \"EM-06\",\n   \"chunk_id\": \"EM-06#c1\",\n   \"source\": \"knowledge_base/equipment_manual.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 1.0,\n   \"text\": \"EM-06 | NS-220 H-08: humidity signal unavailable\\nH-08 means the humidity sensor signal is unavailable. A blank display does not mean humidity is zero. Historical cases may offer context but cannot establish current sensor condition. Record the unavailable reading and seek specialist review. Do not apply the NS-200 temperature procedure to this equipment.\"\n  },\n  {\n   \"section_id\": \"SOP-06\",\n   \"chunk_id\": \"SOP-06#c1\",\n   \"source\": \"knowledge_base/safety_escalation_sop.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.998,\n   \"text\": \"SOP-06 | Specialist routing\\nNS-200 A-17 and A-18 route to environmental or cooling support through the NOC. NS-200 A-71 routes to instrumentation support. NS-220 A-17 routes to environmental support and H-08 to instrumentation support. GL-100 P-04 routes to power support through the NOC. If the model is unclear, request identification before routing to a specialist.\"\n  },\n  {\n   \"section_id\": \"TG-07\",\n   \"chunk_id\": \"TG-07#c1\",\n   \"source\": \"knowledge_base/troubleshooting_guide.txt\",\n   \"revision\": \"1.0\",\n   \"rerank_score\": 0.988,\n   \"text\": \"TG-07 | Visual reference retrieval\\nThe NS-200 reference diagram labels the model, alarm, temperature and advisory fields. The NS-220 diagram labels the humidity field and warning display. The GL-100 diagram identifies the supply-status display. Retrieve the original diagram through the artifact catalogue when asked where a field appears. A reference diagram is not evidence of the current condition of an installed unit.\"\n  }\n ]\n}"
+  },
+  {
+   "tool": "lookup_incidents",
+   "args": {
+    "warning_code": "H-08",
+    "equipment_model": "NS-220",
+    "site_id": "LHR-116"
+   },
+   "output": "{\n \"site_id\": \"LHR-116\",\n \"filters\": {\n  \"warning_code\": \"H-08\",\n  \"equipment_model\": \"NS-220\"\n },\n \"match_count\": 2,\n \"matches\": [\n  {\n   \"incident_id\": \"INC-0010\",\n   \"observed_date\": \"2026-06-28\",\n   \"equipment_model\": \"NS-220\",\n   \"warning_code\": \"H-08\",\n   \"recorded_reading\": \"\",\n   \"recorded_finding\": \"Humidity signal unavailable.\",\n   \"resolution_summary\": \"Authorized specialist review completed.\",\n   \"status\": \"Closed\"\n  },\n  {\n   \"incident_id\": \"INC-0023\",\n   \"observed_date\": \"2026-09-15\",\n   \"equipment_model\": \"NS-220\",\n   \"warning_code\": \"H-08\",\n   \"recorded_reading\": \"\",\n   \"recorded_finding\": \"Humidity signal unavailable.\",\n   \"resolution_summary\": \"Authorized specialist review completed.\",\n   \"status\": \"Closed\"\n  }\n ],\n \"other_records_at_site\": [\n  {\n   \"incident_id\": \"INC-0024\",\n   \"warning_code\": \"A-17\",\n   \"observed_date\": \"2026-07-13\",\n   \"status\": \"Closed\"\n  },\n  {\n   \"incident_id\": \"INC-0050\",\n   \"warning_code\": \"A-17\",\n   \"observed_date\": \"2026-11-09\",\n   \"status\": \"Closed\"\n  },\n  {\n   \"incident_id\": \"INC-0065\",\n   \"warning_code\": \"A-17\",\n   \"observed_date\": \"2026-11-15\",\n   \"status\": \"Closed\"\n  }\n ],\n \"note\": \"Synthetic historical records only. Past findings are not confirmed causes of a new incident.\"\n}"
+  }
+ ],
+ "tools_called": [
+  "lookup_site",
+  "search_knowledge",
+  "lookup_incidents"
+ ],
+ "retrieved_chunk_ids": [
+  "TG-04#c1",
+  "EM-06#c1",
+  "SOP-06#c1",
+  "TG-07#c1"
+ ],
+ "cited_evidence": [
+  "EM-06#c1",
+  "INC-0010",
+  "INC-0023",
+  "LHR-116",
+  "SOP-06#c1",
+  "TG-04#c1"
+ ],
+ "unsupported_citations": [],
+ "models_used": [
+  "gemini-3.5-flash-lite"
+ ],
+ "model_calls": 2
+}

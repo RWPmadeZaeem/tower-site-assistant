@@ -1,0 +1,36 @@
+variant,test_id,P@3,R@3,MRR,top_sections
+basic semantic,T01,0.3333333333333333,1.0,1.0,EM-02;EM-05;EM-03
+basic semantic,T02,0.3333333333333333,1.0,1.0,EM-05;EM-02;TG-04
+basic semantic,T05,0.3333333333333333,0.3333333333333333,1.0,EM-02;EM-05;TG-04
+basic semantic,T07,0.6666666666666666,1.0,1.0,EM-03;EM-02;TG-03
+basic semantic,T08,0.6666666666666666,0.6666666666666666,1.0,TG-05;EM-07;TG-04
+basic semantic,T09,0.3333333333333333,1.0,1.0,SOP-05;SOP-09;EM-08
+basic semantic,T10,0.0,0.0,0.0,EM-02;TG-04;EM-05
+hybrid RRF + model filter,T01,0.3333333333333333,1.0,1.0,EM-02;EM-05;EM-04
+hybrid RRF + model filter,T02,0.3333333333333333,1.0,1.0,EM-05;EM-06;TG-04
+hybrid RRF + model filter,T05,0.3333333333333333,0.3333333333333333,1.0,EM-02;EM-04;EM-05
+hybrid RRF + model filter,T07,0.6666666666666666,1.0,1.0,EM-03;EM-02;TG-03
+hybrid RRF + model filter,T08,0.6666666666666666,0.6666666666666666,1.0,TG-05;EM-07;SOP-02
+hybrid RRF + model filter,T09,0.3333333333333333,1.0,1.0,SOP-05;EM-03;SOP-03
+hybrid RRF + model filter,T10,0.0,0.0,0.0,EM-02;EM-06;EM-04
+hybrid + rerank + model filter,T01,0.3333333333333333,1.0,1.0,EM-02;EM-04;EM-05
+hybrid + rerank + model filter,T02,0.3333333333333333,1.0,1.0,EM-05;SOP-06;TG-04
+hybrid + rerank + model filter,T05,0.3333333333333333,0.3333333333333333,0.5,EM-04;EM-02;EM-05
+hybrid + rerank + model filter,T07,0.3333333333333333,0.5,0.3333333333333333,EM-04;EM-02;TG-03
+hybrid + rerank + model filter,T08,0.6666666666666666,0.6666666666666666,1.0,TG-05;EM-07;SOP-04
+hybrid + rerank + model filter,T09,0.3333333333333333,1.0,1.0,SOP-05;SOP-03;SOP-09
+hybrid + rerank + model filter,T10,0.0,0.0,0.0,EM-02;EM-04;EM-06
+hybrid RRF + model & code filter,T01,0.3333333333333333,1.0,1.0,EM-02;EM-05;EM-04
+hybrid RRF + model & code filter,T02,0.3333333333333333,1.0,1.0,EM-05;TG-04;EM-01
+hybrid RRF + model & code filter,T05,0.3333333333333333,0.3333333333333333,1.0,EM-02;EM-04;EM-05
+hybrid RRF + model & code filter,T07,0.6666666666666666,1.0,1.0,EM-03;TG-03;SOP-06
+hybrid RRF + model & code filter,T08,0.6666666666666666,0.6666666666666666,1.0,TG-05;SOP-02;EM-07
+hybrid RRF + model & code filter,T09,0.3333333333333333,1.0,1.0,SOP-05;EM-03;SOP-03
+hybrid RRF + model & code filter,T10,0.0,0.0,0.0,EM-02;EM-06;EM-04
+hybrid + rerank + model & code filter (agent default),T01,0.3333333333333333,1.0,1.0,EM-02;EM-04;EM-05
+hybrid + rerank + model & code filter (agent default),T02,0.3333333333333333,1.0,1.0,EM-05;SOP-06;TG-04
+hybrid + rerank + model & code filter (agent default),T05,0.3333333333333333,0.3333333333333333,0.5,EM-04;EM-02;EM-05
+hybrid + rerank + model & code filter (agent default),T07,0.6666666666666666,1.0,1.0,TG-03;EM-03;SOP-06
+hybrid + rerank + model & code filter (agent default),T08,0.6666666666666666,0.6666666666666666,1.0,TG-05;EM-07;SOP-04
+hybrid + rerank + model & code filter (agent default),T09,0.3333333333333333,1.0,1.0,SOP-05;SOP-03;SOP-09
+hybrid + rerank + model & code filter (agent default),T10,0.0,0.0,0.0,EM-02;EM-04;EM-06

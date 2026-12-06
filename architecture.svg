@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#94a3b8;stroke-width:1.5;rx:10}
+      .agent{fill:#dbeafe;stroke:#2563eb;stroke-width:2}
+      .tool{fill:#f8fafc;stroke:#64748b;stroke-width:1.5}
+      .data{fill:#fef9c3;stroke:#ca8a04;stroke-width:1.2}
+      .out{fill:#dcfce7;stroke:#16a34a;stroke-width:2}
+      .guard{fill:#fee2e2;stroke:#dc2626;stroke-width:1.2}
+      .t{font-size:16px;font-weight:700;fill:#0f172a}
+      .s{font-size:12.5px;fill:#334155}
+      .xs{font-size:11.5px;fill:#475569}
+      .ln{stroke:#475569;stroke-width:1.6;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1000" height="720" fill="#ffffff"/>
+
+  <!-- Engineer -->
+  <rect x="350" y="18" width="300" height="58" rx="10" class="box"/>
+  <text x="500" y="42" text-anchor="middle" class="t">Field Engineer</text>
+  <text x="500" y="62" text-anchor="middle" class="s">question + site ID + panel photo path</text>
+  <path d="M500 76 V112" class="ln"/>
+
+  <!-- Agent -->
+  <rect x="150" y="114" width="700" height="112" rx="12" class="agent"/>
+  <text x="500" y="140" text-anchor="middle" class="t">Tower Site AI Agent  (LangChain create_agent + Gemini)</text>
+  <text x="500" y="162" text-anchor="middle" class="s">System prompt: read-only, model-first interpretation, SOP safety rules, cite only tool evidence</text>
+  <text x="500" y="182" text-anchor="middle" class="s">Middleware: ModelFallback (3.8-flash → 3.7-flash → 3.5-flash-lite → 3.1-flash-lite)</text>
+  <text x="500" y="202" text-anchor="middle" class="s">ModelCallLimit (8 per run) · ToolCallLimit (12 per run)</text>
+
+  <path d="M260 226 V268" class="ln"/>
+  <path d="M500 226 V268" class="ln"/>
+  <path d="M740 226 V268" class="ln"/>
+
+  <!-- Tools -->
+  <rect x="40" y="270" width="290" height="160" rx="10" class="tool"/>
+  <text x="185" y="294" text-anchor="middle" class="t">Advanced RAG</text>
+  <text x="185" y="314" text-anchor="middle" class="s">search_knowledge(query, model)</text>
+  <text x="56" y="338" class="xs">• query transform: add model ID</text>
+  <text x="56" y="356" class="xs">• metadata filter: model + warning code</text>
+  <text x="56" y="374" class="xs">• hybrid: BM25 + FAISS (Gemini embeddings)</text>
+  <text x="56" y="392" class="xs">• Reciprocal Rank Fusion → FlashRank rerank</text>
+  <text x="56" y="410" class="xs">• returns section_id + chunk_id to cite</text>
+
+  <rect x="355" y="270" width="290" height="160" rx="10" class="tool"/>
+  <text x="500" y="294" text-anchor="middle" class="t">Multimodal Analysis</text>
+  <text x="500" y="314" text-anchor="middle" class="s">analyze_panel_image(artifact)</text>
+  <text x="371" y="334" class="xs">  Tesseract OCR → model, code, reading, site</text>
+  <text x="500" y="358" text-anchor="middle" class="s">search_artifacts(query, model, category)</text>
+  <text x="500" y="382" text-anchor="middle" class="s">get_reference_diagram(id, question)</text>
+  <text x="371" y="402" class="xs">  original PNG → Gemini vision (layout only)</text>
+  <text x="371" y="420" class="xs">  IDs/paths validated against the catalogue</text>
+
+  <rect x="670" y="270" width="290" height="160" rx="10" class="tool"/>
+  <text x="815" y="294" text-anchor="middle" class="t">Site Lookup</text>
+  <text x="815" y="318" text-anchor="middle" class="s">lookup_site(site_id)</text>
+  <text x="686" y="338" class="xs">  register model vs photo → conflict check</text>
+  <text x="815" y="364" text-anchor="middle" class="s">lookup_incidents(site, code, model)</text>
+  <text x="686" y="384" class="xs">  exact-match filters, scoped "no match"</text>
+  <text x="686" y="402" class="xs">  lists other codes at the site separately</text>
+  <text x="686" y="420" class="xs">  IDs validated (LHR-045, A-17 formats)</text>
+
+  <!-- Data -->
+  <path d="M185 430 V468" class="ln"/>
+  <path d="M500 430 V468" class="ln"/>
+  <path d="M815 430 V468" class="ln"/>
+  <rect x="40" y="470" width="290" height="66" rx="8" class="data"/>
+  <text x="185" y="495" text-anchor="middle" class="s">knowledge_base/*.txt</text>
+  <text x="185" y="515" text-anchor="middle" class="xs">27 sections EM / TG / SOP → 27 chunks</text>
+  <rect x="355" y="470" width="290" height="66" rx="8" class="data"/>
+  <text x="500" y="495" text-anchor="middle" class="s">images/ + artifact_catalogue.json</text>
+  <text x="500" y="515" text-anchor="middle" class="xs">6 field panels · 3 reference diagrams</text>
+  <rect x="670" y="470" width="290" height="66" rx="8" class="data"/>
+  <text x="815" y="495" text-anchor="middle" class="s">site_register.csv · incident_history.csv</text>
+  <text x="815" y="515" text-anchor="middle" class="xs">24 sites · 84 historical incidents</text>
+
+  <!-- Output -->
+  <path d="M150 170 H20 V616 H147" class="ln" stroke-dasharray="5 4"/>
+  <text x="26" y="560" class="xs" transform="rotate(-90 26 560)">final answer</text>
+  <rect x="150" y="570" width="500" height="92" rx="12" class="out"/>
+  <text x="400" y="596" text-anchor="middle" class="t">Evidence-Based Response</text>
+  <text x="400" y="618" text-anchor="middle" class="s">visible observation · reference meaning · history</text>
+  <text x="400" y="638" text-anchor="middle" class="s">recommended escalation · limitations · cited IDs</text>
+  <text x="400" y="656" text-anchor="middle" class="xs">(EM-02#c1, INC-0001, PANEL-001, DIAG-002 …)</text>
+
+  <rect x="680" y="570" width="280" height="92" rx="12" class="guard"/>
+  <text x="820" y="594" text-anchor="middle" class="t">Kept separately</text>
+  <text x="820" y="616" text-anchor="middle" class="s">tool trace (runs/&lt;case&gt;.json)</text>
+  <text x="820" y="636" text-anchor="middle" class="s">citation check vs tool outputs</text>
+  <text x="820" y="654" text-anchor="middle" class="s">evaluation log + retrieval metrics</text>
+
+  <text x="500" y="700" text-anchor="middle" class="xs">No write tools · no live telemetry · no ticketing · fictional training data only</text>
+</svg>

@@ -1,0 +1,85 @@
+incident_id,site_id,equipment_model,warning_code,observed_date,recorded_reading,recorded_finding,resolution_summary,status
+INC-0001,LHR-045,NS-200,A-17,2026-08-12,47 C,Specialist recorded restricted external airflow.,Authorized cooling team resolved condition.,Closed
+INC-0002,LHR-045,NS-200,A-17,2026-10-04,49 C,Specialist recorded cooling-system fault.,Authorized cooling team completed repair.,Closed
+INC-0003,LHR-045,NS-200,A-71,2026-11-02,,Temperature signal unavailable.,Instrumentation review completed.,Closed
+INC-0004,LHR-071,NS-220,A-17,2026-09-18,81 %RH,Elevated humidity recorded.,Environmental review completed.,Closed
+INC-0005,KHI-012,GL-100,P-04,2026-10-15,,Supply-monitoring advisory reviewed.,Power team closed case.,Closed
+INC-0006,ISB-019,NS-200,A-18,2026-11-15,,Cooling status unavailable.,Specialist review requested.,Open
+INC-0007,MUX-119,NS-220,A-17,2026-06-06,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0008,LHR-120,GL-100,P-04,2026-09-30,,Supply status advisory reviewed.,Specialist review pending.,Open
+INC-0009,MUX-107,NS-220,H-08,2026-06-25,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0010,LHR-116,NS-220,H-08,2026-06-28,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0011,ISB-114,GL-100,P-04,2026-11-24,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0012,MUX-119,NS-220,A-17,2026-10-27,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0013,MUX-123,GL-100,P-04,2026-10-17,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0014,MUX-119,NS-220,A-17,2026-07-08,,Humidity advisory reviewed.,Specialist review pending.,Open
+INC-0015,ISB-122,NS-220,H-08,2026-08-13,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0016,KHI-117,GL-100,P-04,2026-07-11,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0017,KHI-121,NS-200,A-18,2026-08-20,,Cooling status unavailable.,Authorized specialist review completed.,Closed
+INC-0018,MUX-119,NS-220,A-17,2026-08-19,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0019,MUX-115,NS-200,A-18,2026-08-12,,Cooling status unavailable.,Authorized specialist review completed.,Closed
+INC-0020,LHR-120,GL-100,P-04,2026-08-28,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0021,LHR-104,NS-220,H-08,2026-08-27,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0022,LHR-112,NS-200,A-17,2026-09-17,,Elevated temperature advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0023,LHR-116,NS-220,H-08,2026-09-15,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0024,LHR-116,NS-220,A-17,2026-07-13,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0025,ISB-110,NS-220,A-17,2026-08-16,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0026,LHR-104,NS-220,H-08,2026-08-27,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0027,ISB-122,NS-220,H-08,2026-07-30,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0028,KHI-117,GL-100,P-04,2026-09-13,,Supply status advisory reviewed.,Specialist review pending.,Open
+INC-0029,ISB-106,NS-200,A-18,2026-06-18,,Cooling status unavailable.,Authorized specialist review completed.,Closed
+INC-0030,MUX-107,NS-220,A-17,2026-06-22,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0031,LHR-120,GL-100,P-04,2026-07-10,,Supply status advisory reviewed.,Specialist review pending.,Open
+INC-0032,LHR-108,GL-100,P-04,2026-07-19,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0033,LHR-108,GL-100,P-04,2026-09-07,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0034,KHI-113,NS-220,H-08,2026-08-23,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0035,LHR-104,NS-220,H-08,2026-07-24,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0036,MUX-123,GL-100,P-04,2026-10-27,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0037,KHI-109,NS-200,A-71,2026-09-19,,Temperature signal unavailable.,Specialist review pending.,Open
+INC-0038,MUX-107,NS-220,A-17,2026-07-22,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0039,MUX-119,NS-220,H-08,2026-07-10,,Humidity signal unavailable.,Specialist review pending.,Open
+INC-0040,MUX-107,NS-220,A-17,2026-10-27,,Humidity advisory reviewed.,Specialist review pending.,Open
+INC-0041,LHR-108,GL-100,P-04,2026-10-10,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0042,MUX-119,NS-220,H-08,2026-09-01,,Humidity signal unavailable.,Specialist review pending.,Open
+INC-0043,MUX-111,GL-100,P-04,2026-07-21,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0044,ISB-118,NS-200,A-17,2026-06-28,,Elevated temperature advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0045,LHR-104,NS-220,A-17,2026-11-15,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0046,KHI-117,GL-100,P-04,2026-11-01,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0047,LHR-120,GL-100,P-04,2026-08-22,,Supply status advisory reviewed.,Specialist review pending.,Open
+INC-0048,LHR-120,GL-100,P-04,2026-06-02,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0049,MUX-123,GL-100,P-04,2026-06-21,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0050,LHR-116,NS-220,A-17,2026-11-09,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0051,ISB-106,NS-200,A-18,2026-09-16,,Cooling status unavailable.,Authorized specialist review completed.,Closed
+INC-0052,ISB-114,GL-100,P-04,2026-11-08,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0053,KHI-113,NS-220,A-17,2026-07-21,,Humidity advisory reviewed.,Specialist review pending.,Open
+INC-0054,MUX-115,NS-200,A-71,2026-10-28,,Temperature signal unavailable.,Authorized specialist review completed.,Closed
+INC-0055,ISB-110,NS-220,H-08,2026-09-10,,Humidity signal unavailable.,Specialist review pending.,Open
+INC-0056,LHR-120,GL-100,P-04,2026-11-21,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0057,KHI-117,GL-100,P-04,2026-10-04,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0058,LHR-112,NS-200,A-17,2026-06-18,,Elevated temperature advisory reviewed.,Specialist review pending.,Open
+INC-0059,LHR-112,NS-200,A-71,2026-06-30,,Temperature signal unavailable.,Authorized specialist review completed.,Closed
+INC-0060,KHI-113,NS-220,H-08,2026-10-08,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0061,LHR-112,NS-200,A-18,2026-09-14,,Cooling status unavailable.,Authorized specialist review completed.,Closed
+INC-0062,MUX-115,NS-200,A-17,2026-08-03,,Elevated temperature advisory reviewed.,Specialist review pending.,Open
+INC-0063,MUX-111,GL-100,P-04,2026-10-31,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0064,MUX-115,NS-200,A-71,2026-06-28,,Temperature signal unavailable.,Authorized specialist review completed.,Closed
+INC-0065,LHR-116,NS-220,A-17,2026-11-15,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0066,ISB-122,NS-220,H-08,2026-06-12,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0067,LHR-104,NS-220,A-17,2026-11-23,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0068,ISB-106,NS-200,A-17,2026-09-27,,Elevated temperature advisory reviewed.,Specialist review pending.,Open
+INC-0069,KHI-113,NS-220,A-17,2026-07-03,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0070,ISB-106,NS-200,A-71,2026-06-10,,Temperature signal unavailable.,Authorized specialist review completed.,Closed
+INC-0071,LHR-108,GL-100,P-04,2026-06-20,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0072,KHI-105,GL-100,P-04,2026-07-27,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0073,MUX-115,NS-200,A-71,2026-06-17,,Temperature signal unavailable.,Authorized specialist review completed.,Closed
+INC-0074,MUX-123,GL-100,P-04,2026-09-20,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0075,KHI-109,NS-200,A-71,2026-09-08,,Temperature signal unavailable.,Authorized specialist review completed.,Closed
+INC-0076,KHI-117,GL-100,P-04,2026-06-26,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0077,ISB-106,NS-200,A-71,2026-07-16,,Temperature signal unavailable.,Authorized specialist review completed.,Closed
+INC-0078,ISB-110,NS-220,A-17,2026-06-14,,Humidity advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0079,KHI-121,NS-200,A-18,2026-07-16,,Cooling status unavailable.,Authorized specialist review completed.,Closed
+INC-0080,KHI-121,NS-200,A-18,2026-08-23,,Cooling status unavailable.,Authorized specialist review completed.,Closed
+INC-0081,MUX-111,GL-100,P-04,2026-06-29,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0082,LHR-108,GL-100,P-04,2026-07-28,,Supply status advisory reviewed.,Authorized specialist review completed.,Closed
+INC-0083,ISB-110,NS-220,H-08,2026-07-15,,Humidity signal unavailable.,Authorized specialist review completed.,Closed
+INC-0084,LHR-108,GL-100,P-04,2026-06-16,,Supply status advisory reviewed.,Specialist review pending.,Open

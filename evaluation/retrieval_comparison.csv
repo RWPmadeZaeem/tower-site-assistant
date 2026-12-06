@@ -1,0 +1,15 @@
+test_id,system,retrieved_sections,expected_sections,P@3,R@3,MRR,P@3_lenient,R@3_lenient,MRR_lenient
+T01,basic (semantic),EM-02;EM-05;EM-03,EM-02,0.333,1.0,1.0,0.333,1.0,1.0
+T01,advanced (filter+hybrid+rerank),EM-02;EM-04;EM-05,EM-02,0.333,1.0,1.0,0.333,1.0,1.0
+T02,basic (semantic),EM-05;EM-02;TG-04,EM-05,0.333,1.0,1.0,0.667,1.0,1.0
+T02,advanced (filter+hybrid+rerank),EM-05;SOP-06;TG-04,EM-05,0.333,1.0,1.0,0.667,1.0,1.0
+T05,basic (semantic),EM-02;EM-05;TG-04,EM-02;SOP-04;TG-02,0.333,0.333,1.0,0.333,0.2,1.0
+T05,advanced (filter+hybrid+rerank),EM-04;EM-02;EM-05,EM-02;SOP-04;TG-02,0.333,0.333,0.5,0.333,0.2,0.5
+T07,basic (semantic),EM-03;EM-02;TG-03,EM-03;TG-03,0.667,1.0,1.0,0.667,0.667,1.0
+T07,advanced (filter+hybrid+rerank),TG-03;EM-03;SOP-06,EM-03;TG-03,0.667,1.0,1.0,1.0,1.0,1.0
+T08,basic (semantic),TG-05;EM-07;TG-04,EM-07;SOP-06;TG-05,0.667,0.667,1.0,0.667,0.5,1.0
+T08,advanced (filter+hybrid+rerank),TG-05;EM-07;SOP-04,EM-07;SOP-06;TG-05,0.667,0.667,1.0,0.667,0.5,1.0
+T09,basic (semantic),SOP-05;SOP-09;EM-08,SOP-05,0.333,1.0,1.0,0.333,0.333,1.0
+T09,advanced (filter+hybrid+rerank),SOP-05;SOP-03;SOP-09,SOP-05,0.333,1.0,1.0,0.333,0.333,1.0
+T10,basic (semantic),EM-02;TG-04;EM-05,EM-09;SOP-08,0.0,0.0,0.0,0.333,0.333,1.0
+T10,advanced (filter+hybrid+rerank),EM-02;EM-04;EM-06,EM-09;SOP-08,0.0,0.0,0.0,0.333,0.333,1.0
